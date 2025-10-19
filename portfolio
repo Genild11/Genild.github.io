@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Your Name</h1>
+        <p>Quantitative Analyst | Python Developer | Data-Driven Thinker</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I’m a data and finance professional with a focus on quantitative trading, risk management,
+            and algorithmic strategies. I combine Python, statistical analysis, and financial modeling
+            to create powerful tools and insights for decision-making.
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Enhanced Buy/Sell Zone Indicator</h3>
+            <p>
+                A trading indicator combining volume analysis, liquidity detection, and ATR-based
+                risk management. Built in Pine Script and translated to Python for backtesting.
+            </p>
+            <a href="https://github.com/yourusername/EnhancedBuySellIndicator" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project">
+            <h3>Portfolio Optimization with Modern Portfolio Theory</h3>
+            <p>
+                Optimized asset allocations using expected returns, covariance matrices, and efficient
+                frontier visualization in Python.
+            </p>
+            <a href="https://github.com/yourusername/PortfolioOptimization" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project">
+            <h3>Market Liquidity and Volume Analysis</h3>
+            <p>
+                Analyzed liquidity sweeps and volume anomalies using pandas and matplotlib.
+            </p>
+            <a href="https://github.com/yourusername/LiquidityAnalysis" target="_blank">View on GitHub</a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:yourname@email.com">yourname@email.com</a></p>
+        <p>LinkedIn: <a href="https://linkedin.com/in/yourusername" target="_blank">@yourusername</a></p>
+        <p>GitHub: <a href="https://github.com/yourusername" target="_blank">@yourusername</a></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Your Name — Built with ❤️ and GitHub Pages</p>
+    </footer>
+</body>
+</html>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #222;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+nav a {
+    color: #ddd;
+    margin: 0 1rem;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #00b894;
+}
+
+section {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+h2 {
+    border-bottom: 2px solid #00b894;
+    padding-bottom: 0.3rem;
+}
+
+.project {
+    background: white;
+    margin: 1.5rem 0;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.project a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    color: #00b894;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #111;
+    color: white;
+    font-size: 0.9rem;
+}
+
